@@ -1,0 +1,22 @@
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Data (download from Kaggle, do not commit)
+*.csv
+data/
+
+# Exported copies of the notebook (duplicates, contain student IDs)
+*.html
+*.pdf
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.env
